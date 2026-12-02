@@ -98,3 +98,11 @@ este lo que hace es una organizacion mas detallada como dividirlos
 
 Para que sirve?
 Da ordenes como la capa tres al repartir la entrega completada
+
+### Las capas superiores del modelo OSI
+Ya vimos las capas 3 (red) y 4 (transporte); faltan las tres más cercanas al usuario: sesión (5), presentación (6) y aplicación (7), que trabajan con datos, no con paquetes ni rutas.
+### Act. 3.3 (1/12/26)
+Diferiencias entre TCP y UDP
+
+- **TCP** es como mandar un mensaje por WhatsApp o llamada donde confirmas que sí te escucharon y si se corta algo lo repiten
+- **UDP** es como gritar en una reunión o mandar notitas sueltas llega rápido y sin tanto rollo, pero si alguien no oyó o llega revuelto
